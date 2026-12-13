@@ -5,7 +5,7 @@ papers, mathematical derivations, and implementations.
 
 ## Roadmap
 
-- [ ] REINFORCE
+- [x] REINFORCE
 - [ ] Actor-Critic
 - [ ] DQN
 - [ ] TRPO
